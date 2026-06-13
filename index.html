@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Document</title>
+    <link rel="stylesheet" href="./public/css/normalize.css">
+    <link rel="stylesheet" href="./public/css/header.css">
+    <link rel="stylesheet" href="./public/css/index.css">
+    <link rel="stylesheet" href="./public/css/services.css">
+    <link rel="stylesheet" href="./public/css/footer.css">
+    <script src="https://kit.fontawesome.com/3cf8ee9758.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- BARRA DE NAVEGACION -->
+    <header class="header">
+        <!-- SECCION MENU PARA CELULARES -->
+        <section class="header__sectionBtnImg">
+            <button id="openNavbar">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+                <img src="./public/media/logo.webp" alt="logo.png">
+        </section>
+        <!-- NAVBAR PRINCIPAL -->
+        <nav class="header__nav">
+            <ul class="header__nav__ul">
+                <li class="header__nav__li">
+                    <a href="#">
+                        <i class="fa-solid fa-house"></i>
+                        <span>INICIO</span>
+                    </a>
+                </li>
+                <li class="header__nav__li">
+                    <a href="#">
+                        <i class="fa-solid fa-id-badge"></i>
+                        <span>SOBRE NOSOTROS</span>
+                    </a>
+                </li>
+                <li class="header__nav__li">
+                    <a href="#">
+                        <i class="fa-solid fa-table-list"></i>
+                        <span>SERVICIOS</span>
+                    </a>
+                </li>
+            </ul>
+            <section>
+                <img src="./public/media/logo.webp" alt="logo.png">
+            </section>
+            <ul class="header__nav__ul">
+                <li class="header__nav__li">
+                    <a href="#">
+                        <i class="fa-solid fa-envelope-open"></i>
+                        <span>CONTACTANOS</span>
+                    </a>
+                </li>
+                <li class="header__nav__li">
+                    <a href="#">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>ESTUDIOS</span>
+                    </a>
+                </li>
+                <li class="header__nav__li">
+                    <a href="#">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>AYUDA Y SOPORTE</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PAGINA -->
+    <main class="main">
+        <video autoplay muted loop webkit-playsinline playsinline preload="auto" id="bg-video">
+            <source src="./public/media/wallpaper.mp4"  type="video/mp4">
+        </video>
+        <div class="overlay"></div>
+        <article class="main__content-page">
+            <!-- BIENVENIDA A LA PAGINA -->
+            <section class="main__content-page__welcome">
+                <span>
+                    <h1>Tu corte también habla por ti.</h1>
+                    <p>Una experiencia pensada para que el cliente no solo reserve un servicio, sino que sienta que eligió su próxima versión.</p>
+                </span>
+                <button>
+                    <i class="fa-solid fa-calendar-plus"></i>
+                    <span>Agendar Cita</span>
+                </button>
+            </section>
+            <!-- SECCION DE SERVICIOS -->
+            <section class="main__content-page__services">
+                <h2>SERVICIOS</h2>
+                <section class="services" id="services">
+                    <article class="card" data-title="Fade Premium" data-meta="45 min • $35.000" data-desc="Degradado limpio con líneas precisas y acabado moderno." data-img="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1200&q=80">
+                        <div class="card-content">
+                            <h3>Fade Premium</h3>
+                            <div class="meta">45 min • $35.000</div>
+                            <p>Un look limpio y contemporáneo.</p>
+                            <span class="btn">Ver servicio</span>
+                        </div>
+                    </article>
+                    <article class="card" data-title="Barba Premium" data-meta="30 min • $22.000" data-desc="Definición elegante con perfilado preciso." data-img="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1200&q=80">
+                        <div class="card-content">
+                            <h3>Barba Premium</h3>
+                            <div class="meta">30 min • $22.000</div>
+                            <p>Detalle fino y presencia.</p>
+                            <span class="btn">Ver servicio</span>
+                        </div>
+                    </article>
+                    <article class="card" data-title="Corte + Barba" data-meta="60 min • $50.000" data-desc="El combo completo para un acabado impecable." data-img="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80">
+                        <div class="card-content">
+                            <h3>Corte + Barba</h3>
+                            <div class="meta">60 min • $50.000</div>
+                            <p>Presencia completa.</p>
+                            <span class="btn">Ver servicio</span>
+                        </div>
+                    </article>
+                    <article class="card" data-title="Diseño con Navaja" data-meta="25 min • $18.000" data-desc="Detalles de carácter con líneas personalizadas." data-img="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=1200&q=80">
+                        <div class="card-content">
+                            <h3>Diseño con Navaja</h3>
+                            <div class="meta">25 min • $18.000</div>
+                            <p>Un toque distinto.</p>
+                            <span class="btn">Ver servicio</span>
+                        </div>
+                    </article>
+                    <article class="card" data-title="Corte Ejecutivo" data-meta="40 min • $32.000" data-desc="Elegancia limpia para cualquier ocasión." data-img="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80">
+                        <div class="card-content">
+                            <h3>Corte Ejecutivo</h3>
+                            <div class="meta">40 min • $32.000</div>
+                            <p>Clásico y pulido.</p>
+                            <span class="btn">Ver servicio</span>
+                        </div>
+                    </article>
+                
+                    <!-- AQUI IRÀN TODOS LOS SERVICIOS QUE SE OFREZCAN -->
+                </section>
+                </div>
+
+                <div class="modal" id="modal">
+                <div class="modal-box">
+                    <button class="close" id="close">✕</button>
+                    <img id="modalImg" src="" alt="">
+                    <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <div class="meta" id="modalMeta"></div>
+                    <p id="modalDesc"></p>
+                    <a href="#" class="btn">Reservar ahora</a>
+                    </div>
+                </div>
+                </div>
+            </section>
+
+        </article>
+
+    </main>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h2 class="logo">✂️ Barber Studio</h2>
+            <p>
+                Estilo, precisión y confianza en cada corte.
+                Tu imagen merece lo mejor.
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contacto</h3>
+            <p>📍 Cali, Colombia</p>
+            <p>📞 +57 300 123 4567</p>
+            <p>✉️ contacto@barberstudio.com</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Horarios</h3>
+            <p>Lun - Vie: 9:00 AM - 8:00 PM</p>
+            <p>Sábados: 8:00 AM - 8:00 PM</p>
+            <p>Domingos: Cerrado</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Síguenos</h3>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">TikTok</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Barber Studio. Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+
+
+
+    <script src="./public/js/navbar.js"></script>
+    <script src="./public/js/carrusel.js"></script>
+    <script src="./public/js/loopFondo.js"></script>
+
+
+
+</body>
+</html>
